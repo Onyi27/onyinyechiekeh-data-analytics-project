@@ -1,7 +1,9 @@
 Data Analytics Project - Sales Performance Dashboard
 
 Name: Ekeh, Onyinyechi Ngozi
+
 Course: Data Analytics
+
 School: Tech4Youth
 
 Project Description
